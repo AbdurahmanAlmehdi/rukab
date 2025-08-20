@@ -1,0 +1,35 @@
+# Flutter & Dart
+build/
+.dart_tool/
+.packages
+.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+.idea/
+*.iml
+*.log
+*.tmp
+*.swp
+
+# iOS
+ios/Pods/
+ios/Runner.xcworkspace/
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+
+# Android
+android/.gradle/
+android/app/build/
+android/local.properties
+
+# Packages
+packages/core/.dart_tool/
+packages/core/build/
+packages/core/.idea/
+packages/core/pubspec.lock
+
+# VSCode
+.vscode/
+
